@@ -1,0 +1,12 @@
+# src/vista/colores.py
+NEGRO = (0, 0, 0)
+BLANCO = (255, 255, 255)
+VERDE_MESA = (34, 139, 34)
+VERDE_OSCURO = (0, 100, 0)
+ROJO = (200, 0, 0)
+AZUL = (0, 100, 200)
+AMARILLO = (255, 215, 0)
+GRIS = (200, 200, 200)
+GRIS_OSCURO = (80, 80, 80)
+MARRON = (139, 69, 19)
+DORADO = (255, 215, 0)
